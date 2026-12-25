@@ -25,5 +25,8 @@
     "hexo-renderer-stylus": "^1.1.0",
     "hexo-server": "^1.0.0",
     "hexo-symbols-count-time": "^0.7.1"
+  },
+  "overrides": {
+    "parse5": "8.1.1"
   }
 }
